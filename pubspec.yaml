@@ -1,6 +1,6 @@
 name: celebration_fx
-description: A high-performance physics-driven particle celebration engine for Flutter. Features confetti cannons, coin explosions, fireworks, heart fountains, star bursts, and custom particle widgets.
-version: 1.0.0
+description: A high-performance physics-driven particle celebration engine for Flutter featuring confetti cannons, coin drops, fireworks, heart fountains, and star bursts.
+version: 1.0.1
 homepage: https://github.com/ShahzainBaloch/celebration_fx
 repository: https://github.com/ShahzainBaloch/celebration_fx
 issue_tracker: https://github.com/ShahzainBaloch/celebration_fx/issues

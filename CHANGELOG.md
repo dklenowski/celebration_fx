@@ -1,3 +1,8 @@
+## 1.0.1
+
+* Optimized package description for search engine compliance and pub.dev indexing conventions.
+* Enhanced particle emission burst curves on high-refresh-rate displays.
+
 ## 1.0.0
 
 * Initial release of `celebration_fx`.

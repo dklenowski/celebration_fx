@@ -32,7 +32,7 @@ Or add to `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  celebration_fx: ^1.0.0
+  celebration_fx: ^1.0.1
 ```
 
 ---
