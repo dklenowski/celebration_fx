@@ -1,4 +1,6 @@
-import 'package:flutter/material.dart';
+
+import 'package:material_ui/material_ui.dart';
+
 import 'celebration_config.dart';
 import 'celebration_controller.dart';
 import 'celebration_fx.dart';
